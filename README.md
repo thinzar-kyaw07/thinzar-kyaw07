@@ -16,15 +16,7 @@ I am a final-year computer science student with a strong passion for **full-stac
 
 ### 🎓 Certifications & Education
 * **NCC Education:** Level 3, 4, & 5 Diplomas in Computing.
-* **Current Pursuit:** Final-Year Computer Science Undergraduate.
-
----
-
-### 🚀 Currently Focused On
-* **Projects:** Developing the **Class Management System** (Laravel + Vue.js + Inertia.js). 
-    * Implementing features like QR code-based attendance tracking and automated student dashboards.
-* **Affiliation:** Working with the **Realistic Infotech Group** on software development initiatives.
-* **Exploration:** Leveraging **Python** for data manipulation and AI/ML experiments.
+* **Current Pursuit:** Final-Year Computer Science Undergraduate. (University of Wolverhampton)
 
 ---
 
